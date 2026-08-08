@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main{
+    margin-left: 600px;
+    margin-top: 10px;
+    display: flex;
+    color: red;
+    
+}
+
+
+.contact{
+    background:#c0d6ff;
+    padding: 35px;
+    margin-top: 10px;
+}
+
+.contact-title{
+    text-align: center;
+    padding: 15px;
+}
+
+.contact-card{
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    width: 650px;
+    margin: auto;
+
+
+}
+
+label{
+    display:block ;
+    margin-bottom: 10px;
+    
+}
+
+input,textarea{
+    width: 100%;
+    font-size: 20px;
+    padding: 5px;
+    margin-bottom: 10px;
+
+}
+
+.btn-primary{
+    width: 100px;
+    border: none;
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+.text-center{
+    text-align: center;
+}
+
+
+footer{
+    background-color: black;
+    padding: 30px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.h1style{
+    margin-left: 15px;
+}
+
+.para1{
+    margin: 10px;
+    padding: 5px;
+    line-height: 1;
+    font-size: 18px;
+
+}
